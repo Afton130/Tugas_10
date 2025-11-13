@@ -1,0 +1,8 @@
+Nama: Chise
+Tugas: 100
+UTS: 95
+UAS: 88
+Rata-rata: 93,70
+Grade: A
+Hasil: Lulus
+--------------------------------------
